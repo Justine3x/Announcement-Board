@@ -1,0 +1,11 @@
+function postAnnouncement() {
+    let message = document.getElementById("messageInput").value;
+
+    document.getElementById("outputBox").innerText = message;
+}
+
+const form = document.getElementById("myform");
+form.addEventListener("submit", function(event) {
+    event.preventDefault();
+    form.reset();
+});
